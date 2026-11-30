@@ -2,6 +2,8 @@
 
 The agent skills I use day to day. Each one is a folder with a `SKILL.md` that works with Claude Code, Cursor, Codex or anything else that reads the [Agent Skills](https://agentskills.io/specification) format.
 
+- **[code-review](./skills/code-review/SKILL.md)**: Read-only adversarial review for diffs, commits, branches, and PRs that checks for real bugs, silent failures, drift, and regressions without editing code.
+- **[deslop](./skills/deslop/SKILL.md)**: Cleans up AI slop in a diff or branch—unnecessary comments, dead abstractions, style leaks, and low-signal tests—while keeping behavior and visual intent intact.
 - **[ui-degreaser](./skills/ui-degreaser/SKILL.md)**: Strips the AI slop out of UI work, like eyebrow text, filler copy and generic layouts, plus code comments that add nothing.
 
 ## Install

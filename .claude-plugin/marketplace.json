@@ -15,6 +15,24 @@
       "skills": [
         "./skills/ui-degreaser"
       ]
+    },
+    {
+      "name": "code-review",
+      "description": "Read-only adversarial code review for diffs, commits, branches, and PRs with drift checks and before/after equivalence tracing",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/code-review"
+      ]
+    },
+    {
+      "name": "deslop",
+      "description": "Surgical AI-slop cleanup that strips noisy comments, dead abstractions, style leaks, and low-signal tests while preserving behavior",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/deslop"
+      ]
     }
   ]
 }
