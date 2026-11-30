@@ -1,6 +1,6 @@
-# Deslop Playbook
+# Degrease Playbook
 
-Apply these rules in order during Step 3 of `deslop`. Goal: fewer moving parts and faster comprehension—not line-golfing.
+Apply these rules in order during Step 3 of `degrease`. Goal: fewer moving parts and faster comprehension—not line-golfing.
 
 ## 1. Comment & Doc Slop
 

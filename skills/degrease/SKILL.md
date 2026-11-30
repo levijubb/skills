@@ -1,17 +1,18 @@
 ---
-name: deslop
+name: degrease
 description: >-
   Surgical AI-slop cleanup and code simplification skill. Mutates scoped files
   in place to strip unnecessary comments, dead code, pass-through wrappers,
   speculative abstractions, style leaks, accidental drift, and low-signal tests
   while preserving exact behavior and visual/product intent. Not for read-only
   bug/security audits—use code-review for those. For combined "review and
-  deslop" requests, run code-review first, fix confirmed bugs, then run deslop.
-  Triggers on "deslop", "de-slop", "prune slop", "cleanup pass", "remove
-  unnecessary comments", "remove useless tests", or "clean up this branch/PR".
+  degrease/deslop" requests, run code-review first, fix confirmed bugs, then
+  run degrease. Triggers on "degrease", "deslop", "de-slop", "prune slop",
+  "cleanup pass", "remove unnecessary comments", "remove useless tests", or
+  "clean up this branch/PR".
 ---
 
-# Deslop
+# Degrease
 
 Strip bloat and AI slop from scoped changes to leave the cleanest, simplest, most idiomatic code possible—without breaking behavior, losing edge-case semantics, or redesigning visual intent.
 
@@ -23,7 +24,7 @@ Strip bloat and AI slop from scoped changes to leave the cleanest, simplest, mos
 4. **Repo rules override.** Read `AGENTS.md`, `CLAUDE.md`, and local skills first. Respect all forbidden commands (e.g. disallowed build/migration commands) and use the repo's exact test/lint/format commands.
 5. **No bulk regex rewrites across files.** Make targeted, reviewable edits via standard file-edit tools.
 6. **Every meaningful deletion earns its place.** Never delete a guard, config filter, fallback, or test without verifying what it protected and logging it in the Deletion Ledger.
-7. **Direct, matter-of-fact output.** Skip praise and internal narration. A deslop pass that deletes nothing must explain why.
+7. **Direct, matter-of-fact output.** Skip praise and internal narration. A degrease pass that deletes nothing must explain why.
 
 ## Execution Flow
 
@@ -34,7 +35,7 @@ Strip bloat and AI slop from scoped changes to leave the cleanest, simplest, mos
    - **Explicit target**: Respect user-specified scope (e.g. "staged changes only", "uncommitted only", specific files/PR).
    - **Staged + unstaged awareness**: Note if target files already have staged hunks. Editing them leaves cleanup unstaged on top of the index—state this clearly in the summary and never blindly format whole files over unrelated unstaged work.
 2. **Capture baseline**: Read repo rules (`AGENTS.md`, `CLAUDE.md`, local skills). Run permitted baseline checks (focused tests, typecheck, lint) *before* editing so pre-existing failures are separated from edit-induced ones.
-3. **If combined with review/bug-fixing**: Run `code-review` first, apply confirmed bug fixes and any regression tests, **freeze those bugfix hunks**, and deslop around them so cleanup never undoes a fix or deletes a new regression test.
+3. **If combined with review/bug-fixing**: Run `code-review` first, apply confirmed bug fixes and any regression tests, **freeze those bugfix hunks**, and degrease around them so cleanup never undoes a fix or deletes a new regression test.
 
 ### 2. Pre-Flight Drift & Intent Check
 
@@ -43,7 +44,7 @@ Scan `git diff --stat` and deleted lines before editing:
 - Flag questionable new API endpoints, DB views, or schema changes for the user rather than silently breaking contracts.
 - For inherited / colleague / junior PRs: identify the author's product and visual intent upfront so simplification cleans up implementation without replacing their intended design.
 
-### 3. Deslop Pass *(follow this order)*
+### 3. Degrease Pass *(follow this order)*
 
 Read [references/playbook.md](references/playbook.md) and apply cleanups in sequence:
 

@@ -26,12 +26,12 @@
       ]
     },
     {
-      "name": "deslop",
+      "name": "degrease",
       "description": "Surgical AI-slop cleanup that strips noisy comments, dead abstractions, style leaks, and low-signal tests while preserving behavior",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/deslop"
+        "./skills/degrease"
       ]
     }
   ]

@@ -5,7 +5,7 @@ description: >-
   diffs, commits, branches, or pull requests. Finds verified bugs, regressions,
   silent failures, security vulnerabilities, scale/concurrency hazards, and
   unintended drift (dependencies, migrations, CI filters, legacy boundaries).
-  Never edits source files; for code cleanup or slop removal, use the deslop
+  Never edits source files; for code cleanup or slop removal, use the degrease
   skill. Triggers on "/code-review", "$code-review", "review my changes",
   "review this PR", "check for regressions", "adversarial review", or "ready
   for prod".

@@ -39,7 +39,7 @@ Mark each finding **`Confirmed`** (proven directly in source/tests) or **`Plausi
 ### 4. Test Signal & Coverage Gaps *(trigger: behavior changes or test diffs)*
 - Missing regression tests for bug fixes, critical calculations, auth boundaries, or failure paths.
 - Test strength: ask *"if I inverted this condition or removed this guard, would a test fail?"* Flag tests that only mirror mocks or implementation details while leaving behavior untested.
-- Note low-signal or duplicate test bloat (do not block on it; flag as P3 or suggest a `deslop` pass).
+- Note low-signal or duplicate test bloat (do not block on it; flag as P3 or suggest a `degrease` pass).
 
 ### 5. Architecture, Blast Radius & Inherited PRs *(trigger: shared modules, refactors, legacy areas, colleague/junior PRs)*
 - **Legacy & boundary leaks**: Feature logic bleeding into shared modules, or unintended edits to legacy endpoints/pages.
